@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:59:00.106897+00:00",
+  "updatedAt": "2026-12-02T01:09:12.966327+00:00",
   "team": {
     "id": 143,
     "name": "Philadelphia Phillies",
@@ -10,8 +10,8 @@
     "baseUrl": "https://statsapi.mlb.com/api/v1"
   },
   "roster": {
-    "total40": 36,
-    "active": 36,
+    "total40": 39,
+    "active": 39,
     "il": 0,
     "unknownStatus": 0
   },
@@ -41,6 +41,18 @@
       "il": null
     },
     {
+      "id": 657656,
+      "name": "Ramón Laureano",
+      "number": "4",
+      "bat": "R",
+      "throw": "R",
+      "position": null,
+      "status": "ACTIVE",
+      "roster40": true,
+      "active": true,
+      "il": null
+    },
+    {
       "id": 681082,
       "name": "Bryson Stott",
       "number": "5",
@@ -59,6 +71,18 @@
       "bat": "R",
       "throw": "R",
       "position": "SS",
+      "status": "ACTIVE",
+      "roster40": true,
+      "active": true,
+      "il": null
+    },
+    {
+      "id": 662139,
+      "name": "Daulton Varsho",
+      "number": "9",
+      "bat": "L",
+      "throw": "R",
+      "position": "CF",
       "status": "ACTIVE",
       "roster40": true,
       "active": true,
@@ -173,6 +197,18 @@
       "il": null
     },
     {
+      "id": 650402,
+      "name": "Gleyber Torres",
+      "number": "25",
+      "bat": "R",
+      "throw": "R",
+      "position": "2B",
+      "status": "ACTIVE",
+      "roster40": true,
+      "active": true,
+      "il": null
+    },
+    {
       "id": 605400,
       "name": "Aaron Nola",
       "number": "27",
@@ -249,6 +285,18 @@
       "name": "Zack Wheeler",
       "number": "45",
       "bat": "L",
+      "throw": "R",
+      "position": "P",
+      "status": "ACTIVE",
+      "roster40": true,
+      "active": true,
+      "il": null
+    },
+    {
+      "id": 686934,
+      "name": "Alex McFarlane",
+      "number": "47",
+      "bat": "R",
       "throw": "R",
       "position": "P",
       "status": "ACTIVE",
@@ -382,18 +430,6 @@
       "number": "61",
       "bat": "L",
       "throw": "L",
-      "position": "P",
-      "status": "ACTIVE",
-      "roster40": true,
-      "active": true,
-      "il": null
-    },
-    {
-      "id": 686934,
-      "name": "Alex McFarlane",
-      "number": "71",
-      "bat": "R",
-      "throw": "R",
       "position": "P",
       "status": "ACTIVE",
       "roster40": true,
